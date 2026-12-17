@@ -49,12 +49,12 @@ function FighterResultCard({ result }) {
                 </div>
             </div>
 
-            {fighter.next_fight_date && 
+            {fighter.next_fight_date &&
             <p>
                 <strong>Next Fight On {fighter.next_fight_date} Against {fighter.next_opponent}</strong>
             </p>
             }
-            
+
         </div>
     )
 }

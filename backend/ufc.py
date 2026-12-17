@@ -46,7 +46,7 @@ def web_scraper_tool(url:str) -> str:
 
         print("SCRAPED CONTENT: ", text[:2000])
         print("IMAGE URL FOUND:", image)
-        
+
         return f"Content from {url}: {text}. Image url: {image}"
     except Exception as e:
         return f"Error fetching or parsing page {url}: {str(e)}"
@@ -173,6 +173,6 @@ def get_fighter():
     except Exception as e:
         traceback.print_exc()
         return jsonify({"error": str(e)}), 500
-    
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", debug=False, port=3000)
