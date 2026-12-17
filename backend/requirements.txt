@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-community
+flask
+flask-cors
+pydantic
+python-dotenv
+duckduckgo-search
+langchain-tavily
+requests
+beautifulsoup4
